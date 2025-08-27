@@ -1,5 +1,3 @@
-# QMAC Workshops
-
 The Quantitative Metabolite Analysis Center (QMAC) is a full-service metabolomics hub at the Parnassus campus, equipped with state-of-the-art mass spectrometers for targeted and untargeted metabolomics.
 
 You can find all the materials for the workshops that QMAC offers on this page.
