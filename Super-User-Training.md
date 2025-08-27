@@ -19,7 +19,7 @@ The curriculum includes:
 
 This structured timeline allows trainees to progressively build competency, with tasks overlapping strategically across platforms to maximize lab access and learning.
 
-![Training Curriculum Schedule](images/Superuser_Training_Program_Curriculum.png)
+![alt](https://github.com/user-attachments/assets/6d5df2d4-eeb4-4a15-a0e4-02ec28d11f05)
 
 
 ## How to become a superuser
@@ -35,7 +35,8 @@ Becoming a superuser involves a multi-step process that ensures both administrat
 5. **Superuser Agreement Form – Part 2** – A final confirmation of your competency and agreement to lab protocols.
 6. **Superuser Status Granted** – You now have flexible, independent access to instrumentation as a certified superuser.
 
-![alt](https://github.com/user-attachments/assets/6d5df2d4-eeb4-4a15-a0e4-02ec28d11f05)
+![alt](https://github.com/user-attachments/assets/8ed5e6e5-974b-47bf-ad30-62a43b504e35)
+
 
 
 ## Bi-yearly Training Program
