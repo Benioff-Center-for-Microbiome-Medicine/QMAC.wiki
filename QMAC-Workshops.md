@@ -10,5 +10,5 @@ You can find all the materials for the workshops that QMAC offers on this page.
 
 ## Advanced Metabolomics Analysis
 
-## [Superuser Training Program](https://github.com/Benioff-Center-for-Microbiome-Medicine/QMAC/wiki/Super-User-Training)
+## [Super User Training Program](https://github.com/Benioff-Center-for-Microbiome-Medicine/QMAC/wiki/Super-User-Training)
 
