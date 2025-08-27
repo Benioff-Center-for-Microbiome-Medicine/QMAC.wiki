@@ -12,5 +12,5 @@ You can find all the materials for the workshops that QMAC offers on this page.
 ## Understanding the assay
 
 
-## Becoming a super user
+## Superuser Training Program
 
