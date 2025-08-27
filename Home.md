@@ -12,5 +12,5 @@ You can find all the materials for the workshops that QMAC offers on this page.
 ## Understanding the assay
 
 
-## Superuser Training Program
+## [Superuser Training Program](https://github.com/Benioff-Center-for-Microbiome-Medicine/QMAC/wiki/Super-User-Training)
 
