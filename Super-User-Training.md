@@ -2,7 +2,7 @@ This training program is designed for advanced users who wish to gain independen
 
 ## Overview of the curriculum
 
-The training curriculum is designed to be hands-on, structured, and modular, ensuring thorough understanding and practical proficiency across all instrument platforms. Below is the weekly training schedule that outlines key tasks and milestones across three primary platforms:
+The training curriculum is designed to be hands-on, structured, and modular, ensuring thorough understanding and practical proficiency across all instrument platforms. Below is a week-long training schedule that outlines key tasks and milestones across three primary platforms:
 
 * LC-TQMS (Liquid Chromatography – Triple Quadrupole Mass Spectrometry)
 * LC-HRMS (Liquid Chromatography – High Resolution Mass Spectrometry)
