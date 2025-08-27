@@ -1,6 +1,4 @@
-# Super User Training
-
-Welcome to the Super User Training repository. This training program is designed for advanced users who wish to gain independent access to our instruments with maximum scheduling flexibility and minimal supervision. Superusers are trusted and proficient operators who understand not only the technical use of the equipment but also the lab’s safety and data quality standards.
+This training program is designed for advanced users who wish to gain independent access to our instruments with maximum scheduling flexibility and minimal supervision. Superusers are trusted and proficient operators who understand not only the technical use of the equipment but also the lab’s safety and data quality standards.
 
 ## Overview of the curriculum
 
