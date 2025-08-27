@@ -33,8 +33,7 @@ Becoming a superuser involves a multi-step process that ensures both administrat
 5. **Superuser Agreement Form – Part 2** – A final confirmation of your competency and agreement to lab protocols.
 6. **Superuser Status Granted** – You now have flexible, independent access to instrumentation as a certified superuser.
 
-![alt](https://github.com/user-attachments/assets/8ed5e6e5-974b-47bf-ad30-62a43b504e35)
-
+![alt](https://github.com/user-attachments/assets/8cbbfbb3-c705-407e-b7c5-f60dc30515fb)
 
 
 ## Bi-yearly Training Program
