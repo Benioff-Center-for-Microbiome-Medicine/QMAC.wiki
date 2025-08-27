@@ -19,6 +19,8 @@ This structured timeline allows trainees to progressively build competency, with
 
 ![alt](https://github.com/user-attachments/assets/6d5df2d4-eeb4-4a15-a0e4-02ec28d11f05)
 
+Please note that to maintain superuser status, you are required to use the trained instrument at least once every 6 months.
+
 
 ## How to become a superuser
 
