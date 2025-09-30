@@ -17,7 +17,7 @@ The curriculum includes:
 
 This structured timeline allows trainees to progressively build competency, with tasks overlapping strategically across platforms to maximize lab access and learning.
 
-![alt](https://github.com/user-attachments/assets/6d5df2d4-eeb4-4a15-a0e4-02ec28d11f05)
+![alt](https://github.com/user-attachments/assets/acf5a6f1-54d4-4f6e-b8e1-1d783e6780d3)
 
 _Please note that to maintain superuser status, you are required to use the trained instrument **at least once every 6 months.**_
 
