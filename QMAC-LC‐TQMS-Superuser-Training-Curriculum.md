@@ -21,37 +21,37 @@
 * What common errors do you expect during source installation, and how do you correct them?
 
 # Sample Preparation
-## Session leader: Jacob Brockert
-## Goal: Verify understanding of consistent, sample type specific, contamination-free sample prep.
+Session leader: Jacob Brockert
+Goal: Verify understanding of consistent, sample type specific, contamination-free sample prep.
 ## Agenda Overview:
-•	Introduction to SOPs and extraction types:
-o	How to determine which SOP to use (flowchart overview)
-o	Extraction techniques and tips 
-o	Overview of extraction issues and troubleshooting
-•	Introduction to standards and extraction buffers:
-o	Overview of relevant solvents 
-o	Unit conversions and standardization 
-o	How to calculate, dilute, and spike internal standards 
-o	Controls and their purposes in MS experimentation 
-•	Hands-on Demonstrations: 
-o	Demo 1: How to extract solid samples (MX and LX extractions) 
-o	Demo 2: How to extract liquid samples (MX and LX extractions) 
-o	Demo 3: How to prep and use extraction instrumentation 
-o	Demo 4: How to resuspend and prepare samples for LCMS 
-•	Introduction to standard curves and QC generation:
-o	How to make a standard curve 
-o	How to determine dilution factors 
+* Introduction to SOPs and extraction types:
+> * How to determine which SOP to use (flowchart overview)
+> * Extraction techniques and tips 
+> * Overview of extraction issues and troubleshooting
+* Introduction to standards and extraction buffers:
+> * Overview of relevant solvents 
+> * Unit conversions and standardization 
+> * How to calculate, dilute, and spike internal standards 
+> * Controls and their purposes in MS experimentation 
+* Hands-on Demonstrations: 
+> * Demo 1: How to extract solid samples (MX and LX extractions) 
+> * Demo 2: How to extract liquid samples (MX and LX extractions) 
+> * Demo 3: How to prep and use extraction instrumentation 
+> * Demo 4: How to resuspend and prepare samples for LCMS 
+* Introduction to standard curves and QC generation:
+> * How to make a standard curve 
+> * How to determine dilution factors 
 ## Post Training Validation - Tasks:
-•	Prepare samples including standards (e.g., standards curve samples, CCV standard, instrument controls) following SOP.
-•	Demonstrate correct solvent choice and dilution factors.
-•	Filter and label samples appropriately.
+* Prepare samples including standards (e.g., standards curve samples, CCV standard, instrument controls) following SOP.
+* Demonstrate correct solvent choice and dilution factors.
+* Filter and label samples appropriately.
 ## Post Training Validation - Questions:
-•	How would you prepare a calibration curve for a target analyte?
-•	What steps help avoid sample carryover or cross-contamination?
-•	What filters or vials are appropriate for LC-MS applications?
-•	How would you design a target molecule stability study?
-•	How would you test for sample-specific dilution factors? 
-•	How would you test a spike-in and recovery?
+* How would you prepare a calibration curve for a target analyte?
+* What steps help avoid sample carryover or cross-contamination?
+* What filters or vials are appropriate for LC-MS applications?
+* How would you design a target molecule stability study?
+* How would you test for sample-specific dilution factors? 
+* How would you test a spike-in and recovery?
 
 # Data Acquisition
 ## Session leader: Darren Dumlao
