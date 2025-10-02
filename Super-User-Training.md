@@ -7,7 +7,7 @@ The training curriculum is designed to be hands-on, structured, and modular, ens
 * [LC-TQMS (Liquid Chromatography – Triple Quadrupole Mass Spectrometry)](https://github.com/Benioff-Center-for-Microbiome-Medicine/QMAC/wiki/QMAC-LC%E2%80%90TQMS-Superuser-Training-Curriculum)
 * LC-HRMS (Liquid Chromatography – High Resolution Mass Spectrometry)
 * GC-HRMS (Gas Chromatography – High Resolution Mass Spectrometry)
-* MALDI
+* MALDI (Matrix-Assisted Laser Desorption/Ionization)
 
 The curriculum includes:
 
