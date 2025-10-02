@@ -7,6 +7,7 @@ The training curriculum is designed to be hands-on, structured, and modular, ens
 * LC-TQMS (Liquid Chromatography – Triple Quadrupole Mass Spectrometry)
 * LC-HRMS (Liquid Chromatography – High Resolution Mass Spectrometry)
 * GC-HRMS (Gas Chromatography – High Resolution Mass Spectrometry)
+* MALDI
 
 The curriculum includes:
 
