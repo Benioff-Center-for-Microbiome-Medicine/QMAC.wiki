@@ -1,25 +1,24 @@
 # Instrument Setup
-## Session leader: Darren Dumlao
-## Goal 
-Ensure the trainee can safely and accurately initialize the system.
+**Session leader**: Darren Dumlao
+**Goal**: Ensure the trainee can safely and accurately initialize the system.
 ## Agenda Overview:
-•	Triplequadrupole basics & theory
-•	Analytical basics
-•	Instrumentation
-o	System Components
-o	Mobile phase set up / purge
-o	Column switching 
-o	Post-run cleaning and maintenance
+* Triplequadrupole basics & theory
+* Analytical basics
+* Instrumentation
+> * System Components
+> * Mobile phase set up / purge
+> * Column switching 
+> * Post-run cleaning and maintenance
 ## Post Training Validation - Tasks:
-•	Perform a full system startup (e.g., vacuum, electronics, software).
-•	Calibrate the mass spectrometer using tuning solution.
-•	Set up ESI source correctly, including checking for leaks.
-•	Check system pressure and baseline stability.
+* Perform a full system startup (e.g., vacuum, electronics, software).
+* Calibrate the mass spectrometer using tuning solution.
+* Set up ESI source correctly, including checking for leaks.
+* Check system pressure and baseline stability.
 ## Post Training Validation - Questions:
-•	What are the steps to safely power up the LC-MS system?
-•	How do you verify that the vacuum is fully operational?
-•	What criteria determine if tuning and calibration were successful?
-•	What common errors do you expect during source installation, and how do you correct them?
+* What are the steps to safely power up the LC-MS system?
+* How do you verify that the vacuum is fully operational?
+* What criteria determine if tuning and calibration were successful?
+* What common errors do you expect during source installation, and how do you correct them?
 
 # Sample Preparation
 ## Session leader: Jacob Brockert
